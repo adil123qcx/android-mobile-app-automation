@@ -1,0 +1,33 @@
+
+# Dependencies
+node_modules/
+
+# Local Appium installation
+.appium/
+
+# WebdriverIO temporary files
+.wdio/
+logs/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+
+# Generated WebdriverIO reports
+reports/*
+!reports/.gitkeep
+!reports/screenshots/
+!reports/screenshots/.gitkeep
+reports/screenshots/*.png
+
+# ReportingLabs history
+reporting-labs.history.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Build and coverage output
+coverage/
+dist/
